@@ -1,0 +1,26 @@
+---
+title: "<Project Name> Brief"
+type: "project"
+date: "YYYY-MM-DD"
+owners: ["Name"]
+status: "draft" # draft|active|paused|done
+tags: ["project","<domain>"]
+related: []
+---
+## Context
+…
+## Goals / Non-Goals
+- Goals: …
+- Non-Goals: …
+## Milestones & Timeline
+- M1 — date — outcome
+## Risks & Mitigations
+- …
+## Architecture / Interfaces
+- …
+## Dependencies
+- …
+## Success Metrics
+- …
+## Open Questions
+- …
